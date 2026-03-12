@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<body onload="calc_front(); drawWheelClick();">
+
+<h1>Spoke length calculator</h1>
+
+
+
+<h2>Rim dimensions</h2>
+
+<table>
+<tr>
+	<td>Effective rim diameter =</td>
+	<td><input type="number" id="inpERD" value="602"> mm</td>
+</tr>
+<tr>
+	<td>Rim depth =</td>
+	<td><input type="number" id="inpRD" value="18"> mm</td>
+</tr>
+</table>
+
+<h2>Hub dimensions</h2>
+
+<table>
+<tr>
+	<td>Pitch circle diameter = </td>
+	<td><input type="number" id="inpPCD" value="40"> mm</td>
+</tr>
+<tr>
+	<td>Flange diameter = </td>
+	<td><input type="number" id="inpFD" value="50"> mm</td>
+</tr>
+<tr>
+	<td>Flange offset = </td>
+	<td><input type="number" id="inpFO" value="0"> mm</td>
+</tr>
+<tr>
+	<td>Spoke hole diameter = </td>
+	<td><input id="inpSHD" value="2.6"> mm</td>
+</tr>
+<tr>
+	<td>Cross pattern = </td>
+	<td><input type="number" id="inpCross" value="3"></td>
+</tr>
+<tr>
+	<td>Number of spokes = </td>
+	<td><input type="number" id="inpSpokes" value="32" step="4"></td>
+</tr>
+</table>
+
+<h2>Spoke dimensions</h2>
+
+<table>
+<tr>
+	<td>Spoke thickness =</td>
+	<td><input type="number" id="inpST" value="2.0"> mm</td>
+</tr>
+<tr>
+	<td>Spoke head diamter =</td>
+	<td><input type="number" id="inpSpokeHeadDiameter" value="3.8"> mm</td>
+</tr>
+</table>
+
+
+
+<button type="button" onclick="calc_front()">Recalculate spoke length</button>
+<button type="button" onclick="drawWheelClick()">Redraw front wheel</button>
+
+<p id="frontLength"></p>
+
+<canvas id="canvFrontWheel" width="500" height="500" style="border:1px solid grey;"></canvas>
+
+<p>
+<button type="button" onclick="zoomInClick()">Zoom in</button>
+<button type="button" onclick="zoomOutClick()">Zoom out</button>
+<input type="number" id="inpZoom" value="100">%
+</p>
+
+<p>
+<button type="button" onclick="zoomFitWheel()">Fit wheel</button>
+<button type="button" onclick="zoomFitHub()">Fit hub</button>
+</p>
+
+<script src="spoke_length.js"></script> 
+
+</body>
+</html>
